@@ -1,0 +1,670 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<osm version="0.6" generator="JOSM">
+    <MetaInfo format_version="2" map_version="3" />
+    <node id='100' lat='39.681236' lon='116.767125'>
+        <tag k='local_x' v='30684.665811' />
+        <tag k='local_y' v='-24888.072970' />
+        <tag k='ele' v='0.000000' />
+    </node>
+    <node id='101' lat='39.681379' lon='116.767268'>
+        <tag k='local_x' v='30696.935248' />
+        <tag k='local_y' v='-24872.278639' />
+        <tag k='ele' v='0.000000' />
+    </node>
+    <node id='102' lat='39.681521' lon='116.767410'>
+        <tag k='local_x' v='30709.204678' />
+        <tag k='local_y' v='-24856.484302' />
+        <tag k='ele' v='0.000000' />
+    </node>
+    <node id='103' lat='39.681664' lon='116.767553'>
+        <tag k='local_x' v='30721.474093' />
+        <tag k='local_y' v='-24840.689953' />
+        <tag k='ele' v='0.000000' />
+    </node>
+    <node id='104' lat='39.681806' lon='116.767695'>
+        <tag k='local_x' v='30733.743485' />
+        <tag k='local_y' v='-24824.895586' />
+        <tag k='ele' v='0.000000' />
+    </node>
+    <node id='105' lat='39.681949' lon='116.767838'>
+        <tag k='local_x' v='30746.012847' />
+        <tag k='local_y' v='-24809.101196' />
+        <tag k='ele' v='0.000000' />
+    </node>
+    <node id='106' lat='39.682092' lon='116.767981'>
+        <tag k='local_x' v='30758.282172' />
+        <tag k='local_y' v='-24793.306778' />
+        <tag k='ele' v='0.000000' />
+    </node>
+    <node id='107' lat='39.682234' lon='116.768123'>
+        <tag k='local_x' v='30770.551452' />
+        <tag k='local_y' v='-24777.512324' />
+        <tag k='ele' v='0.000000' />
+    </node>
+    <node id='108' lat='39.682377' lon='116.768266'>
+        <tag k='local_x' v='30782.820681' />
+        <tag k='local_y' v='-24761.717831' />
+        <tag k='ele' v='0.000000' />
+    </node>
+    <node id='109' lat='39.682519' lon='116.768408'>
+        <tag k='local_x' v='30795.089860' />
+        <tag k='local_y' v='-24745.923298' />
+        <tag k='ele' v='0.000000' />
+    </node>
+    <node id='110' lat='39.682662' lon='116.768551'>
+        <tag k='local_x' v='30807.358992' />
+        <tag k='local_y' v='-24730.128729' />
+        <tag k='ele' v='0.000000' />
+    </node>
+    <node id='111' lat='39.682805' lon='116.768694'>
+        <tag k='local_x' v='30819.628078' />
+        <tag k='local_y' v='-24714.334125' />
+        <tag k='ele' v='0.000000' />
+    </node>
+    <node id='112' lat='39.682947' lon='116.768836'>
+        <tag k='local_x' v='30831.897122' />
+        <tag k='local_y' v='-24698.539488' />
+        <tag k='ele' v='0.000000' />
+    </node>
+    <node id='113' lat='39.683090' lon='116.768979'>
+        <tag k='local_x' v='30844.166125' />
+        <tag k='local_y' v='-24682.744819' />
+        <tag k='ele' v='0.000000' />
+    </node>
+    <node id='114' lat='39.683232' lon='116.769121'>
+        <tag k='local_x' v='30856.435091' />
+        <tag k='local_y' v='-24666.950122' />
+        <tag k='ele' v='0.000000' />
+    </node>
+    <node id='115' lat='39.683375' lon='116.769264'>
+        <tag k='local_x' v='30868.704021' />
+        <tag k='local_y' v='-24651.155396' />
+        <tag k='ele' v='0.000000' />
+    </node>
+    <node id='116' lat='39.683518' lon='116.769407'>
+        <tag k='local_x' v='30880.972914' />
+        <tag k='local_y' v='-24635.360641' />
+        <tag k='ele' v='0.000000' />
+    </node>
+    <node id='117' lat='39.683660' lon='116.769549'>
+        <tag k='local_x' v='30893.241767' />
+        <tag k='local_y' v='-24619.565856' />
+        <tag k='ele' v='0.000000' />
+    </node>
+    <node id='118' lat='39.683803' lon='116.769692'>
+        <tag k='local_x' v='30905.510577' />
+        <tag k='local_y' v='-24603.771037' />
+        <tag k='ele' v='0.000000' />
+    </node>
+    <node id='119' lat='39.683945' lon='116.769834'>
+        <tag k='local_x' v='30917.779342' />
+        <tag k='local_y' v='-24587.976183' />
+        <tag k='ele' v='0.000000' />
+    </node>
+    <node id='120' lat='39.684088' lon='116.769977'>
+        <tag k='local_x' v='30930.048060' />
+        <tag k='local_y' v='-24572.181293' />
+        <tag k='ele' v='0.000000' />
+    </node>
+    <node id='121' lat='39.684231' lon='116.770120'>
+        <tag k='local_x' v='30942.316727' />
+        <tag k='local_y' v='-24556.386364' />
+        <tag k='ele' v='0.000000' />
+    </node>
+    <node id='122' lat='39.684373' lon='116.770262'>
+        <tag k='local_x' v='30954.585344' />
+        <tag k='local_y' v='-24540.591395' />
+        <tag k='ele' v='0.000000' />
+    </node>
+    <node id='123' lat='39.684516' lon='116.770405'>
+        <tag k='local_x' v='30966.853915' />
+        <tag k='local_y' v='-24524.796390' />
+        <tag k='ele' v='0.000000' />
+    </node>
+    <node id='124' lat='39.684658' lon='116.770547'>
+        <tag k='local_x' v='30979.122449' />
+        <tag k='local_y' v='-24509.001357' />
+        <tag k='ele' v='0.000000' />
+    </node>
+    <node id='125' lat='39.684801' lon='116.770690'>
+        <tag k='local_x' v='30991.390952' />
+        <tag k='local_y' v='-24493.206300' />
+        <tag k='ele' v='0.000000' />
+    </node>
+    <node id='126' lat='39.684944' lon='116.770833'>
+        <tag k='local_x' v='31003.659432' />
+        <tag k='local_y' v='-24477.411225' />
+        <tag k='ele' v='0.000000' />
+    </node>
+    <node id='127' lat='39.685086' lon='116.770975'>
+        <tag k='local_x' v='31015.927897' />
+        <tag k='local_y' v='-24461.616138' />
+        <tag k='ele' v='0.000000' />
+    </node>
+    <node id='128' lat='39.685229' lon='116.771118'>
+        <tag k='local_x' v='31028.196354' />
+        <tag k='local_y' v='-24445.821045' />
+        <tag k='ele' v='0.000000' />
+    </node>
+    <node id='129' lat='39.685236' lon='116.771125'>
+        <tag k='local_x' v='31028.819852' />
+        <tag k='local_y' v='-24445.018319' />
+        <tag k='ele' v='0.000000' />
+    </node>
+    <node id='130' lat='39.681217' lon='116.767157'>
+        <tag k='local_x' v='30687.429819' />
+        <tag k='local_y' v='-24890.220122' />
+        <tag k='ele' v='0.000000' />
+    </node>
+    <node id='131' lat='39.681359' lon='116.767300'>
+        <tag k='local_x' v='30699.699256' />
+        <tag k='local_y' v='-24874.425790' />
+        <tag k='ele' v='0.000000' />
+    </node>
+    <node id='132' lat='39.681502' lon='116.767442'>
+        <tag k='local_x' v='30711.968688' />
+        <tag k='local_y' v='-24858.631451' />
+        <tag k='ele' v='0.000000' />
+    </node>
+    <node id='133' lat='39.681645' lon='116.767585'>
+        <tag k='local_x' v='30724.238105' />
+        <tag k='local_y' v='-24842.837098' />
+        <tag k='ele' v='0.000000' />
+    </node>
+    <node id='134' lat='39.681787' lon='116.767728'>
+        <tag k='local_x' v='30736.507501' />
+        <tag k='local_y' v='-24827.042727' />
+        <tag k='ele' v='0.000000' />
+    </node>
+    <node id='135' lat='39.681930' lon='116.767870'>
+        <tag k='local_x' v='30748.776868' />
+        <tag k='local_y' v='-24811.248332' />
+        <tag k='ele' v='0.000000' />
+    </node>
+    <node id='136' lat='39.682072' lon='116.768013'>
+        <tag k='local_x' v='30761.046199' />
+        <tag k='local_y' v='-24795.453906' />
+        <tag k='ele' v='0.000000' />
+    </node>
+    <node id='137' lat='39.682215' lon='116.768155'>
+        <tag k='local_x' v='30773.315485' />
+        <tag k='local_y' v='-24779.659443' />
+        <tag k='ele' v='0.000000' />
+    </node>
+    <node id='138' lat='39.682357' lon='116.768298'>
+        <tag k='local_x' v='30785.584721' />
+        <tag k='local_y' v='-24763.864941' />
+        <tag k='ele' v='0.000000' />
+    </node>
+    <node id='139' lat='39.682500' lon='116.768441'>
+        <tag k='local_x' v='30797.853907' />
+        <tag k='local_y' v='-24748.070400' />
+        <tag k='ele' v='0.000000' />
+    </node>
+    <node id='140' lat='39.682643' lon='116.768583'>
+        <tag k='local_x' v='30810.123044' />
+        <tag k='local_y' v='-24732.275823' />
+        <tag k='ele' v='0.000000' />
+    </node>
+    <node id='141' lat='39.682785' lon='116.768726'>
+        <tag k='local_x' v='30822.392137' />
+        <tag k='local_y' v='-24716.481211' />
+        <tag k='ele' v='0.000000' />
+    </node>
+    <node id='142' lat='39.682928' lon='116.768868'>
+        <tag k='local_x' v='30834.661186' />
+        <tag k='local_y' v='-24700.686567' />
+        <tag k='ele' v='0.000000' />
+    </node>
+    <node id='143' lat='39.683070' lon='116.769011'>
+        <tag k='local_x' v='30846.930195' />
+        <tag k='local_y' v='-24684.891891' />
+        <tag k='ele' v='0.000000' />
+    </node>
+    <node id='144' lat='39.683213' lon='116.769154'>
+        <tag k='local_x' v='30859.199166' />
+        <tag k='local_y' v='-24669.097187' />
+        <tag k='ele' v='0.000000' />
+    </node>
+    <node id='145' lat='39.683356' lon='116.769296'>
+        <tag k='local_x' v='30871.468101' />
+        <tag k='local_y' v='-24653.302456' />
+        <tag k='ele' v='0.000000' />
+    </node>
+    <node id='146' lat='39.683498' lon='116.769439'>
+        <tag k='local_x' v='30883.736999' />
+        <tag k='local_y' v='-24637.507694' />
+        <tag k='ele' v='0.000000' />
+    </node>
+    <node id='147' lat='39.683641' lon='116.769581'>
+        <tag k='local_x' v='30896.005857' />
+        <tag k='local_y' v='-24621.712901' />
+        <tag k='ele' v='0.000000' />
+    </node>
+    <node id='148' lat='39.683783' lon='116.769724'>
+        <tag k='local_x' v='30908.274673' />
+        <tag k='local_y' v='-24605.918075' />
+        <tag k='ele' v='0.000000' />
+    </node>
+    <node id='149' lat='39.683926' lon='116.769867'>
+        <tag k='local_x' v='30920.543444' />
+        <tag k='local_y' v='-24590.123213' />
+        <tag k='ele' v='0.000000' />
+    </node>
+    <node id='150' lat='39.684069' lon='116.770009'>
+        <tag k='local_x' v='30932.812169' />
+        <tag k='local_y' v='-24574.328314' />
+        <tag k='ele' v='0.000000' />
+    </node>
+    <node id='151' lat='39.684211' lon='116.770152'>
+        <tag k='local_x' v='30945.080843' />
+        <tag k='local_y' v='-24558.533376' />
+        <tag k='ele' v='0.000000' />
+    </node>
+    <node id='152' lat='39.684354' lon='116.770294'>
+        <tag k='local_x' v='30957.349467' />
+        <tag k='local_y' v='-24542.738398' />
+        <tag k='ele' v='0.000000' />
+    </node>
+    <node id='153' lat='39.684496' lon='116.770437'>
+        <tag k='local_x' v='30969.618044' />
+        <tag k='local_y' v='-24526.943387' />
+        <tag k='ele' v='0.000000' />
+    </node>
+    <node id='154' lat='39.684639' lon='116.770580'>
+        <tag k='local_x' v='30981.886582' />
+        <tag k='local_y' v='-24511.148347' />
+        <tag k='ele' v='0.000000' />
+    </node>
+    <node id='155' lat='39.684782' lon='116.770722'>
+        <tag k='local_x' v='30994.155089' />
+        <tag k='local_y' v='-24495.353286' />
+        <tag k='ele' v='0.000000' />
+    </node>
+    <node id='156' lat='39.684924' lon='116.770865'>
+        <tag k='local_x' v='31006.423572' />
+        <tag k='local_y' v='-24479.558207' />
+        <tag k='ele' v='0.000000' />
+    </node>
+    <node id='157' lat='39.685067' lon='116.771007'>
+        <tag k='local_x' v='31018.692038' />
+        <tag k='local_y' v='-24463.763118' />
+        <tag k='ele' v='0.000000' />
+    </node>
+    <node id='158' lat='39.685209' lon='116.771150'>
+        <tag k='local_x' v='31030.960496' />
+        <tag k='local_y' v='-24447.968025' />
+        <tag k='ele' v='0.000000' />
+    </node>
+    <node id='159' lat='39.681255' lon='116.767093'>
+        <tag k='local_x' v='30681.901803' />
+        <tag k='local_y' v='-24885.925819' />
+        <tag k='ele' v='0.000000' />
+    </node>
+    <node id='160' lat='39.681398' lon='116.767235'>
+        <tag k='local_x' v='30694.171240' />
+        <tag k='local_y' v='-24870.131488' />
+        <tag k='ele' v='0.000000' />
+    </node>
+    <node id='161' lat='39.681540' lon='116.767378'>
+        <tag k='local_x' v='30706.440668' />
+        <tag k='local_y' v='-24854.337152' />
+        <tag k='ele' v='0.000000' />
+    </node>
+    <node id='162' lat='39.681683' lon='116.767520'>
+        <tag k='local_x' v='30718.710080' />
+        <tag k='local_y' v='-24838.542807' />
+        <tag k='ele' v='0.000000' />
+    </node>
+    <node id='163' lat='39.681826' lon='116.767663'>
+        <tag k='local_x' v='30730.979469' />
+        <tag k='local_y' v='-24822.748445' />
+        <tag k='ele' v='0.000000' />
+    </node>
+    <node id='164' lat='39.681968' lon='116.767806'>
+        <tag k='local_x' v='30743.248827' />
+        <tag k='local_y' v='-24806.954061' />
+        <tag k='ele' v='0.000000' />
+    </node>
+    <node id='165' lat='39.682111' lon='116.767948'>
+        <tag k='local_x' v='30755.518146' />
+        <tag k='local_y' v='-24791.159649' />
+        <tag k='ele' v='0.000000' />
+    </node>
+    <node id='166' lat='39.682253' lon='116.768091'>
+        <tag k='local_x' v='30767.787420' />
+        <tag k='local_y' v='-24775.365204' />
+        <tag k='ele' v='0.000000' />
+    </node>
+    <node id='167' lat='39.682396' lon='116.768233'>
+        <tag k='local_x' v='30780.056642' />
+        <tag k='local_y' v='-24759.570720' />
+        <tag k='ele' v='0.000000' />
+    </node>
+    <node id='168' lat='39.682539' lon='116.768376'>
+        <tag k='local_x' v='30792.325814' />
+        <tag k='local_y' v='-24743.776196' />
+        <tag k='ele' v='0.000000' />
+    </node>
+    <node id='169' lat='39.682681' lon='116.768519'>
+        <tag k='local_x' v='30804.594939' />
+        <tag k='local_y' v='-24727.981635' />
+        <tag k='ele' v='0.000000' />
+    </node>
+    <node id='170' lat='39.682824' lon='116.768661'>
+        <tag k='local_x' v='30816.864019' />
+        <tag k='local_y' v='-24712.187039' />
+        <tag k='ele' v='0.000000' />
+    </node>
+    <node id='171' lat='39.682966' lon='116.768804'>
+        <tag k='local_x' v='30829.133057' />
+        <tag k='local_y' v='-24696.392409' />
+        <tag k='ele' v='0.000000' />
+    </node>
+    <node id='172' lat='39.683109' lon='116.768946'>
+        <tag k='local_x' v='30841.402056' />
+        <tag k='local_y' v='-24680.597747' />
+        <tag k='ele' v='0.000000' />
+    </node>
+    <node id='173' lat='39.683252' lon='116.769089'>
+        <tag k='local_x' v='30853.671017' />
+        <tag k='local_y' v='-24664.803056' />
+        <tag k='ele' v='0.000000' />
+    </node>
+    <node id='174' lat='39.683394' lon='116.769232'>
+        <tag k='local_x' v='30865.939942' />
+        <tag k='local_y' v='-24649.008336' />
+        <tag k='ele' v='0.000000' />
+    </node>
+    <node id='175' lat='39.683537' lon='116.769374'>
+        <tag k='local_x' v='30878.208829' />
+        <tag k='local_y' v='-24633.213589' />
+        <tag k='ele' v='0.000000' />
+    </node>
+    <node id='176' lat='39.683679' lon='116.769517'>
+        <tag k='local_x' v='30890.477676' />
+        <tag k='local_y' v='-24617.418810' />
+        <tag k='ele' v='0.000000' />
+    </node>
+    <node id='177' lat='39.683822' lon='116.769659'>
+        <tag k='local_x' v='30902.746480' />
+        <tag k='local_y' v='-24601.623999' />
+        <tag k='ele' v='0.000000' />
+    </node>
+    <node id='178' lat='39.683965' lon='116.769802'>
+        <tag k='local_x' v='30915.015239' />
+        <tag k='local_y' v='-24585.829154' />
+        <tag k='ele' v='0.000000' />
+    </node>
+    <node id='179' lat='39.684107' lon='116.769945'>
+        <tag k='local_x' v='30927.283950' />
+        <tag k='local_y' v='-24570.034272' />
+        <tag k='ele' v='0.000000' />
+    </node>
+    <node id='180' lat='39.684250' lon='116.770087'>
+        <tag k='local_x' v='30939.552611' />
+        <tag k='local_y' v='-24554.239351' />
+        <tag k='ele' v='0.000000' />
+    </node>
+    <node id='181' lat='39.684392' lon='116.770230'>
+        <tag k='local_x' v='30951.821221' />
+        <tag k='local_y' v='-24538.444391' />
+        <tag k='ele' v='0.000000' />
+    </node>
+    <node id='182' lat='39.684535' lon='116.770372'>
+        <tag k='local_x' v='30964.089787' />
+        <tag k='local_y' v='-24522.649394' />
+        <tag k='ele' v='0.000000' />
+    </node>
+    <node id='183' lat='39.684678' lon='116.770515'>
+        <tag k='local_x' v='30976.358316' />
+        <tag k='local_y' v='-24506.854366' />
+        <tag k='ele' v='0.000000' />
+    </node>
+    <node id='184' lat='39.684820' lon='116.770658'>
+        <tag k='local_x' v='30988.626815' />
+        <tag k='local_y' v='-24491.059314' />
+        <tag k='ele' v='0.000000' />
+    </node>
+    <node id='185' lat='39.684963' lon='116.770800'>
+        <tag k='local_x' v='31000.895293' />
+        <tag k='local_y' v='-24475.264242' />
+        <tag k='ele' v='0.000000' />
+    </node>
+    <node id='186' lat='39.685105' lon='116.770943'>
+        <tag k='local_x' v='31013.163756' />
+        <tag k='local_y' v='-24459.469157' />
+        <tag k='ele' v='0.000000' />
+    </node>
+    <node id='187' lat='39.685248' lon='116.771085'>
+        <tag k='local_x' v='31025.432213' />
+        <tag k='local_y' v='-24443.674065' />
+        <tag k='ele' v='0.000000' />
+    </node>
+    <way id='1'>
+        <nd ref='100' />
+        <nd ref='101' />
+        <nd ref='102' />
+        <nd ref='103' />
+        <nd ref='104' />
+        <nd ref='105' />
+        <nd ref='106' />
+        <nd ref='107' />
+        <nd ref='108' />
+        <nd ref='109' />
+        <nd ref='110' />
+        <nd ref='111' />
+        <nd ref='112' />
+        <nd ref='113' />
+        <nd ref='114' />
+        <nd ref='115' />
+        <nd ref='116' />
+        <nd ref='117' />
+        <nd ref='118' />
+        <nd ref='119' />
+        <nd ref='120' />
+        <nd ref='121' />
+        <nd ref='122' />
+        <nd ref='123' />
+        <nd ref='124' />
+        <nd ref='125' />
+        <nd ref='126' />
+        <nd ref='127' />
+        <nd ref='128' />
+        <nd ref='129' />
+        <tag k='type' v='line_thin' />
+        <tag k='subtype' v='solid' />
+    </way>
+    <way id='2'>
+        <nd ref='130' />
+        <nd ref='131' />
+        <nd ref='132' />
+        <nd ref='133' />
+        <nd ref='134' />
+        <nd ref='135' />
+        <nd ref='136' />
+        <nd ref='137' />
+        <nd ref='138' />
+        <nd ref='139' />
+        <nd ref='140' />
+        <nd ref='141' />
+        <nd ref='142' />
+        <nd ref='143' />
+        <nd ref='144' />
+        <nd ref='145' />
+        <nd ref='146' />
+        <nd ref='147' />
+        <nd ref='148' />
+        <nd ref='149' />
+        <nd ref='150' />
+        <nd ref='151' />
+        <nd ref='152' />
+        <nd ref='153' />
+        <nd ref='154' />
+        <nd ref='155' />
+        <nd ref='156' />
+        <nd ref='157' />
+        <nd ref='158' />
+        <tag k='type' v='line_thin' />
+        <tag k='subtype' v='solid' />
+    </way>
+    <way id='3'>
+        <nd ref='159' />
+        <nd ref='160' />
+        <nd ref='161' />
+        <nd ref='162' />
+        <nd ref='163' />
+        <nd ref='164' />
+        <nd ref='165' />
+        <nd ref='166' />
+        <nd ref='167' />
+        <nd ref='168' />
+        <nd ref='169' />
+        <nd ref='170' />
+        <nd ref='171' />
+        <nd ref='172' />
+        <nd ref='173' />
+        <nd ref='174' />
+        <nd ref='175' />
+        <nd ref='176' />
+        <nd ref='177' />
+        <nd ref='178' />
+        <nd ref='179' />
+        <nd ref='180' />
+        <nd ref='181' />
+        <nd ref='182' />
+        <nd ref='183' />
+        <nd ref='184' />
+        <nd ref='185' />
+        <nd ref='186' />
+        <nd ref='187' />
+        <tag k='type' v='line_thin' />
+        <tag k='subtype' v='solid' />
+    </way>
+    <!-- 反向车道（新建，使用相同的节点但顺序相反） -->
+    <way id='1001'>
+        <!-- 与way1相反方向 -->
+        <nd ref='129' />
+        <nd ref='128' />
+        <nd ref='127' />
+        <nd ref='126' />
+        <nd ref='125' />
+        <nd ref='124' />
+        <nd ref='123' />
+        <nd ref='122' />
+        <nd ref='121' />
+        <nd ref='120' />
+        <nd ref='119' />
+        <nd ref='118' />
+        <nd ref='117' />
+        <nd ref='116' />
+        <nd ref='115' />
+        <nd ref='114' />
+        <nd ref='113' />
+        <nd ref='112' />
+        <nd ref='111' />
+        <nd ref='110' />
+        <nd ref='109' />
+        <nd ref='108' />
+        <nd ref='107' />
+        <nd ref='106' />
+        <nd ref='105' />
+        <nd ref='104' />
+        <nd ref='103' />
+        <nd ref='102' />
+        <nd ref='101' />
+        <nd ref='100' />
+        <tag k='type' v='line_thin' />
+        <tag k='subtype' v='solid' />
+    </way>
+    <way id='1002'>
+        <!-- 与way2相反方向 -->
+        <nd ref='158' />
+        <nd ref='157' />
+        <nd ref='156' />
+        <nd ref='155' />
+        <nd ref='154' />
+        <nd ref='153' />
+        <nd ref='152' />
+        <nd ref='151' />
+        <nd ref='150' />
+        <nd ref='149' />
+        <nd ref='148' />
+        <nd ref='147' />
+        <nd ref='146' />
+        <nd ref='145' />
+        <nd ref='144' />
+        <nd ref='143' />
+        <nd ref='142' />
+        <nd ref='141' />
+        <nd ref='140' />
+        <nd ref='139' />
+        <nd ref='138' />
+        <nd ref='137' />
+        <nd ref='136' />
+        <nd ref='135' />
+        <nd ref='134' />
+        <nd ref='133' />
+        <nd ref='132' />
+        <nd ref='131' />
+        <nd ref='130' />
+        <tag k='type' v='line_thin' />
+        <tag k='subtype' v='solid' />
+    </way>
+    <way id='1003'>
+        <!-- 与way3相反方向 -->
+        <nd ref='187' />
+        <nd ref='186' />
+        <nd ref='185' />
+        <nd ref='184' />
+        <nd ref='183' />
+        <nd ref='182' />
+        <nd ref='181' />
+        <nd ref='180' />
+        <nd ref='179' />
+        <nd ref='178' />
+        <nd ref='177' />
+        <nd ref='176' />
+        <nd ref='175' />
+        <nd ref='174' />
+        <nd ref='173' />
+        <nd ref='172' />
+        <nd ref='171' />
+        <nd ref='170' />
+        <nd ref='169' />
+        <nd ref='168' />
+        <nd ref='167' />
+        <nd ref='166' />
+        <nd ref='165' />
+        <nd ref='164' />
+        <nd ref='163' />
+        <nd ref='162' />
+        <nd ref='161' />
+        <nd ref='160' />
+        <nd ref='159' />
+        <tag k='type' v='line_thin' />
+        <tag k='subtype' v='solid' />
+    </way>
+    <relation id='10000'>
+        <member type='way' role='centerline' ref='1' />
+        <member type='way' role='left' ref='2' />
+        <member type='way' role='right' ref='3' />
+        <tag k='type' v='lanelet' />
+        <tag k='subtype' v='road' />
+        <tag k='speed_limit' v='30' />
+        <tag k='location' v='urban' />
+        <tag k='one_way' v='yes' />
+    </relation>
+
+    <relation id='20000'>
+        <member type='way' role='centerline' ref='1001' />
+        <member type='way' role='left' ref='1003' />
+        <member type='way' role='right' ref='1002' />
+        <tag k='type' v='lanelet' />
+        <tag k='subtype' v='road' />
+        <tag k='speed_limit' v='30' />
+        <tag k='location' v='urban' />
+        <tag k='one_way' v='yes' />
+    </relation>
+
+</osm>

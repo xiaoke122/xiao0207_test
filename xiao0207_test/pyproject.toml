@@ -1,0 +1,20 @@
+[tool.black]
+# 每行最大字符数（默认88）
+line-length = 120
+
+# 目标Python版本
+target-version = ['py310']
+
+# 不规范化字符串引号（保留原样）
+skip-string-normalization = true
+
+# 跳过魔术尾随逗号
+skip-magic-trailing-comma = false
+
+# 强制排除的文件/目录
+extend-exclude = '''
+/(
+  migrations
+  | some_special_dir
+)/
+'''
